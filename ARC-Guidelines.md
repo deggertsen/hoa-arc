@@ -2,7 +2,7 @@
 # ARCHITECTURAL GUIDELINES STANDARDS & CRITERIA
 
 **Adopted:** September 17, 2020  
-**Revision Date:** November 2026
+**Revision Date:** December 2026
 
 ---
 
@@ -185,7 +185,7 @@ When replacing an existing item with one of identical style, material, and color
    a. Ensuring that the construction site, community properties and roadways are kept clean and free of all debris and waste materials, and that stockpiles of unused materials are kept in a neat and orderly fashion.
    b. Prohibiting the consumption of alcoholic beverages, illegal drugs or other intoxicants that could hamper the safety or well-being of others on the site, and ensuring compliance with all applicable City of Minneola noise ordinances.
 
-7. Exterior construction, repair, and landscaping activity is prohibited from dusk to 7:00 a.m., Monday through Saturday, and is not permitted on Sundays or federal holidays except for emergency repairs. This applies to work performed by the owner as well as by contractors and installers, and all work shall comply with applicable City of Minneola noise ordinances.
+7. Exterior construction, repair, and landscaping activity is prohibited from dusk to 7:00 a.m., Monday through Saturday. Exterior construction and repair work is permitted on Sundays between 9:00 a.m. and 5:00 p.m. Landscaping activity is not permitted on Sundays or federal holidays, and exterior construction and repair work is not permitted on federal holidays, except for emergency repairs. This applies to work performed by the owner as well as by contractors and installers, and all work shall comply with applicable City of Minneola noise ordinances.
 
 ---
 
@@ -288,8 +288,6 @@ When replacing an existing item with one of identical style, material, and color
 
 5. No driveway expansion shall be permitted beyond the external side lines of the garage. Exception: handicap-accessible modifications, subject to ARC approval.
 
-6. Screen doors or curtains are not permitted for garages.
-
 ### Elevations and Reconstruction
 
 #### Elevations (Change in Facade)
@@ -337,7 +335,7 @@ No fence shall be installed without ARC approval. The review period follows Arti
 All fences must comply with the following setback requirements:
 - **Primary Rule:** No fence shall be constructed closer than ten (10) feet back from the forward facing corners of the house.
 - **Exception:** If part of the front face of the house is set deeper (recessed), the minimum setback on that particular side may be reduced to five (5) feet.
-- **Front Yard Restriction:** No fence shall be permitted to extend beyond the front corners of the house in any circumstance. Front yards may not be fenced.
+- **Front Yard Restriction:** No fence shall be permitted to extend beyond the front corners of the house in any circumstance. Front yards shall not be fenced.
 
 #### Standard Lots
 
@@ -424,7 +422,7 @@ Replacement of garage doors shall be painted to match the home's approved color 
 
 1. No garage shall be enclosed or converted into a living area and must at all times be used as a garage for car storage or storage of Owners personal property.
 
-2. No screening is allowed temporarily or permanently on garage door openings.
+2. No screening is allowed temporarily or permanently on garage door openings. Screen doors or curtains are not permitted.
 
 3. Garage doors shall remain closed when the garage is not in use.
 
@@ -477,7 +475,7 @@ Replacement of garage doors shall be painted to match the home's approved color 
 
 3. Holiday lights and decorations to celebrate Christmas, Hanukkah, or other holiday, may be installed commencing on Thanksgiving and shall be removed no later than January 15th of the following year. Brackets, clips and other holders for holiday lights that are installed on a house must be removed at the time that the lights are removed.
 
-4. No more than 3 individual inflatable display items are permitted for any holiday.
+4. No more than 5 individual inflatable display items are permitted for any holiday.
 
 5. Holiday decorations may be placed on the exterior of the lot fifteen (15) days prior to the special day and must be removed fifteen (15) days after the special day.
 
@@ -510,7 +508,7 @@ Replacement of garage doors shall be painted to match the home's approved color 
 
 4. Artificial plants are not permitted in any exterior project or planting bed.
 
-5. A maximum of three (3) potted live plants, or four (4) live plants planted in the bed, and two (2) decorative ornaments are permitted in front of the house or in the rear of a home that is not screened with a fence or other approved screening such as landscaping. Ornaments shall not exceed twenty-four (24) inches in height; large statues are not permitted. Landscape planters with Florida-friendly landscaping are permitted on the non-garage side of the house and require ARC approval.
+5. A maximum of three (3) potted live plants, or four (4) live plants planted in the bed, and two (2) decorative ornaments are permitted in front of the house or in the rear of a home that is not screened with a fence or other approved screening such as landscaping. Ornaments shall not exceed twenty-four (24) inches in height; large statues are not permitted. A planter or planting bed large enough to hold more plants without crowding may contain additional live plants where the spacing and layout remain consistent with the intent of this section, subject to ARC approval. Existing plantings that exceed these maximums are not required to be removed; the limits apply when the plants are replaced or the bed or planter is otherwise changed. Landscape planters with Florida-friendly landscaping are permitted on the non-garage side of the house and require ARC approval.
 
 #### Berms/Drainage Swales
 

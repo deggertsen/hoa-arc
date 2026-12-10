@@ -1,7 +1,7 @@
 # ARC Guidelines Changes Overview
-## Comparing September 2020 (Original) to September 2026 (Current)
+## Comparing September 2020 (Original) to December 2026 (Current)
 
-This document provides an overview of all changes made to the Reserve at Minneola Architectural Guidelines from the original adoption (September 17, 2020) through the latest revision (November 2026).
+This document provides an overview of all changes made to the Reserve at Minneola Architectural Guidelines from the original adoption (September 17, 2020) through the latest revision (December 2026).
 
 ---
 
@@ -10,7 +10,7 @@ This document provides an overview of all changes made to the Reserve at Minneol
 ### Header & Formatting
 - **Title Format:** Changed from `## ARCHITECTURAL GUIDELINES` to `# Reserve at Minneola` with `# ARCHITECTURAL GUIDELINES`
 - **Adopted Date:** Formatting updated from italic to bold
-- **Revision Date:** Added **Revision Date:** July 2026
+- **Revision Date:** Added a revision-date line. It now reads November 2026.
 - **Table of Contents:** Added full TOC with anchor links (none existed before)
 - **Definitions Section:** New comprehensive definitions section added
 
@@ -62,10 +62,12 @@ Added clear definitions for key terms:
 - Moved to be near other screen-related sections
 
 ### 3. Hurricane Protection (New Section)
-Replaced the limited "Storm/Hurricane Shutters" section. Current version covers:
-- Storm shutters, impact-resistant windows and doors, and reinforced garage doors
-- Color matching requirements for permanent shutters
-- Timeline for temporary shutter installation/removal (72 hours before, 14 days after)
+Replaced "Storm/Hurricane Shutters." Current version covers:
+- Storm shutters, impact-resistant windows and doors, and reinforced garage doors, with ARC approval and Florida Building Code compliance
+- Permanent shutters shall match or complement the home's exterior color
+- Temporary shutters may go up 72 hours before an expected storm and must come down within 14 days after hurricane conditions have passed
+
+Not carried forward from 2020: permanent shutters limited to accordion or roll-up style; the Lexan, aluminum, and fabric examples; a written extension when storm damage requires the panels to stay; "Shutters may not be closed or installed at any time other than during a storm event"; and "Under no circumstances may storm shutters or protective panels be used as a routine security measure."
 
 ### 4. Temporary Structures (New Section)
 Consolidates temporary structure rules:
@@ -75,48 +77,58 @@ Consolidates temporary structure rules:
 - General safety requirements (no blocking sidewalks, secure against wind, homeowner liability)
 
 ### 5. Solar Panels and Solar Collectors (Dedicated Section)
-Separated from the previous combined "Gutters and Solar Collectors" section. Current version:
+Separated from the 2020 "Gutters and Solar Collectors" section and from "Skylights and Solar Panels." Skylights stayed as their own section. Current solar text:
 - References Florida Statute 163.04
-- Roof placement guidance (rear and side roofs when possible)
-- Equipment color matching requirements
+- Rear and side roofs when possible, and the Association cannot require placement that would impair effective operation
+- Roof-mounted equipment (excluding panels) should match the roof color, and pipes should blend
 - Building code and maintenance requirements
+
+Not carried forward from 2020: flush mounting with appurtenances recessed into the attic; "should not be installed so as to be visible from the street"; the roof-warranty note; and yard-mounted collectors limited to a fenced area and the fence height. July 2026 records the later trim of the longer solar draft.
 
 ---
 
 ## Significantly Modified Sections
 
 ### 1. Introduction Section
-Added language regarding Florida statutes:
+The 2020 second sentence was replaced. It was not an added sentence.
+
+Previous:
+> "To the extent that any government ordinance, building code or regulation is less restrictive than these Guidelines and any standards contained herein, or the Declaration, these Architectural Guidelines and the Declaration shall prevail."
+
+Current:
 > "To the extent that Florida statutes limit the Association's authority to regulate certain items or installations, such statutes shall prevail."
 
-**Impact:** Acknowledges that state law supersedes HOA restrictions where applicable.
+The first sentence is unchanged: a more restrictive government standard still prevails.
+
+**Impact:** A looser local ordinance no longer yields to these guidelines by that sentence. A Florida statute that limits the Association does.
 
 ### 2. Alteration Application Process
 - Renamed from "Alteration Application" to "Alteration Application Process"
-- Added clarification that applications are deemed rejected (not approved) after 30 days
+- The 2020 text already deemed an application rejected if it was not approved within thirty (30) days. That rule was not added later. November 2026 removed it. Approval or denial now follows Article V of the Declaration. See November 2026 Attorney Review.
 - Added comprehensive documentation requirements table mapping each alteration type to required documents
 - Added simplified "Like-for-Like Replacements" path for identical replacements
 
 ### 3. Exterior Painting and Approved Color Schemes
-- Removed specific color prohibition language (Salmon, Dutch Tile Blue)
-- Added option for homeowners to submit photos of color swatches when repainting same colors
-- Simplified approval process for repainting same colors
+- Removed the 2020 sentence seeking to drop the Salmon color scheme and SW0031 Dutch Tile Blue
+- Replaced "Only those colors noted on the Approved Paint Colors Exhibit are permitted" with the Sherwin-Williams HOA color page, repeated in Appendix A: https://www.sherwin-williams.com/homeowners/color/find-and-explore-colors/hoa/minneola/fl/reserve-at-minneola/
+- Added the option to submit photographs of color swatches when repainting the same colors
+- August 2026 changed "older homes" to "phase 1 homes" and added satin as an acceptable body finish. September 2026 added the single-scheme rule.
 
 ### 4. Fencing Section (Reorganized)
 - Added clear "Fence Setback Requirements" subsection with consolidated rules
 - Added "Primary Rule" and "Exception" formatting
 - Reorganized corner lot information into dedicated subsection
 - Added explicit "Front Yard Restriction" statement
-- Moved "Like New Condition" definition to Definitions section
-- All actual fence rules and specifications carried over unchanged
+- Moved "Like New Condition" to Definitions and shortened it. The 2020 seven-day repair deadline was not carried over. Previous fencing text: "At no time will bent, warped, unstable or loose fence panels or posts be allowed for a period of longer than seven days, seven days being deemed a reasonable time period to perform said repairs." The definition now requires fences to be vertical, stable, clean, and free of warped or bent panels, with no stated repair period.
+- Later fence edits (setback formatting, City of Minneola height cite, temporary-removal ban, anchoring ban, and the Article V review cite) are in the August and November 2026 sections. The 2020 rules were not carried over unchanged.
 
 ### 5. Flags Section
 - Title simplified from "Flags - Federal, State, Military" to "Flags"
-- Content simplified to single reference to Florida Statute 720.304
+- Item 1 was shortened to a Florida Statute 720.304 citation. The 2020 size, height, and service-flag detail was not kept. Items 2 and 3 remain. See the July 2026 correction.
 
 ### 6. Generators
-- Added natural gas as a fuel option (was propane only)
-- Added fencing as a screening option (was shrubs/landscaping only)
+- Added natural gas. Previous item 1: generators "run off of propane." Current: "run off of propane or natural gas."
+- Fencing was already in 2020 item 2 ("proper screening – i.e. a fence"). Item 3 was shrubs or other landscaping only. Current item 2 allows a fence or landscaping, and item 3 allows shrubs, landscaping, or fencing.
 
 ### 7. Gutters (Split from Solar)
 - 2020: Combined "Gutters and Solar Collectors" section
@@ -167,7 +179,7 @@ Added language regarding Florida statutes:
 4. Paint colors - Easier to maintain existing scheme without full re-approval
 5. Rear yard grass - No longer required to be grassed (flexibility added)
 6. Solar panels - Explicit Florida Statute 163.04 compliance
-7. Generators - Can now use natural gas; fencing added as screening option
+7. Generators - Can now use natural gas. Fencing was already allowed in 2020 item 2; it was added to the item 3 screening list.
 
 ### Clarifications & Documentation Improvements
 1. Definitions section - Clear definitions of key terms
@@ -177,6 +189,7 @@ Added language regarding Florida statutes:
 5. Table of contents - Easier navigation
 6. Documentation requirements table - Clear checklist for applicants
 7. Like-for-Like replacement path - Simplified process for identical replacements
+8. Holiday inflatables - Cap raised from 3 to 5 on November 17, 2026. See that section.
 
 ### Florida Statute Compliance Updates
 - FS 720.304 - Flag display rights
@@ -190,7 +203,7 @@ Added language regarding Florida statutes:
 
 Based on HOA Board feedback that the January 2026 revision introduced too many changes at once, the following sections were simplified:
 
-1. **Flags:** Trimmed from 3 points to 1 (single statute reference; maintenance covered by general Exterior Maintenance section)
+1. **Flags:** Item 1 was shortened to a Florida Statute 720.304 citation. The 2020 size, height, and flag-type detail in that item was not kept. Items 2 and 3 (faded flags, and flagpole maintenance) were kept. See August 2026, Kept As-Is. This section was not reduced to one point.
 2. **Florida-Friendly Landscaping:** Removed standalone subsection with application bullet points; replaced with single line referencing FS 720.3075 (existing FYN application process in Landscaping section already covers this)
 3. **Solar Panels and Solar Collectors:** Trimmed from 4 subsections to 2 points (removed ground-mounted section, roof warranty disclaimer, "integrated architecture" language, and 30-day repair/removal requirement)
 4. **Hurricane Protection:** Trimmed from comprehensive multi-subsection format (covered measures list, permanent/temporary shutter specs, impact windows, garage doors, erosion controls, general requirements) to 2 points (core policy + timeline only; generator/fuel tank coverage lives in Generators section, maintenance in Exterior Maintenance section)
@@ -212,10 +225,10 @@ The following changes were made after reviewing board member Bill's annotated ed
 5. **Decks/Patios:** Added City of Minneola Planning and Zoning approval requirement for slope/grade changes
 6. **Doors:** Added "Screen doors are allowed" clarification
 7. **Driveways:** Added handicap-accessible driveway extension allowance (4 ft per side, 8 ft total); allowed solid color paver borders (previously prohibited); added paver walkway UE restriction (max 36" width); added handicap-accessible exception for driveway expansion beyond garage lines
-8. **Garage:** Added requirement to paint replacement garage doors within 30 days; prohibited curtains on garage openings
+8. **Garage:** Added the requirement to paint replacement garage doors within thirty (30) days. The 2020 ban "Screen doors are not permitted for garages" was already Driveways item 6. It was not a new Garage rule. November 17, 2026 moved that sentence into Garage item 2.
 9. **Encroachment/Plantings:** Changed "potted plants" to "potted live plants"; allowed landscape planters with Florida-friendly landscaping on non-garage side; prohibited decorative pots and lawn ornaments in front
 10. **Exterior Painting:** Changed "older homes" to "phase 1 homes" for grandfathering; added satin as acceptable exterior finish
-11. **Fencing:** Changed "may not" to "shall not" for front yard fencing; added City of Minneola code reference for 6' max height; prohibited temporary fence removal except during approved construction; prohibited anchoring fences to retaining walls or other fences
+11. **Fencing:** General Condition (a) was changed from "Front yards may not be fenced" to "Front yards shall not be fenced." The Front Yard Restriction bullet still said "may not" until November 17, 2026, when it was aligned to "shall not." Also added the City of Minneola code reference for the 6' maximum, prohibited temporary fence removal except during approved construction, and prohibited anchoring fences to retaining walls or other fences.
 12. **Generators:** Fixed duplicate numbering (two items numbered "1")
 13. **Holiday Decorations:** Fixed typo "five (15) days" to "fifteen (15) days"
 14. **Buffer Landscaping:** Added 8' maximum hedge height
@@ -359,3 +372,45 @@ These comments were not turned into guideline text:
 - Decide whether to pursue counsel's catchall Declaration amendment, or to narrow the sections he marked as unauthorized.
 - Decide whether to add the recorded maintenance-cost agreement he suggested for modifications on Association-maintained areas.
 - Work hours still use "dusk." This revision only restates the September hours as a prohibition.
+
+---
+
+## November 17, 2026
+
+*Document updated: November 17, 2026*
+
+Three guideline edits, plus corrections to this overview where a 2020 difference was missing or an earlier entry no longer matches the current text.
+
+### Guideline edits
+
+1. **Holiday Decorations (4).** Previous: "No more than 3 individual inflatable display items are permitted for any holiday." New: "No more than 5 individual inflatable display items are permitted for any holiday." Impact: the cap is five inflatable display items per holiday. The fifteen-day timing rule is unchanged.
+2. **Garage (2) / Driveways.** Previous: Driveways item 6, "Screen doors are not permitted for garages." Garage item 2 already said "No screening is allowed temporarily or permanently on garage door openings." New: the Driveways sentence was removed, and Garage item 2 now ends "Screen doors or curtains are not permitted." Impact: same ban, filed with the garage rules. Driveways now ends at item 5.
+3. **Fencing, Front Yard Restriction.** Previous bullet: "Front yards may not be fenced." General Condition (a) already said "Front yards shall not be fenced." New bullet: "Front yards shall not be fenced." Impact: the two sentences match. This is the August 2026 wording, applied to the bullet that had been left behind.
+
+### 2020 differences corrected in this overview
+
+These were already in the guidelines. This pass only records them.
+
+1. **Introduction.** The less-restrictive-ordinance sentence was replaced, not added. See Significantly Modified, item 1, for the 2020 wording.
+2. **Alteration Application Process (4).** The deemed-rejected rule was in the 2020 original. It was not a later addition. November 6, 2026 removed it.
+3. **Fencing, Like New.** The seven-day repair deadline was dropped when the definition moved. See Significantly Modified, item 4.
+4. **Screen Enclosures, Patios and Sunrooms.** 2020 item 3 was removed and the later items were renumbered. Previous: "Framing must be anodized or electrostatically painted aluminum to match the framing of windows on the Home." The current section has no framing-finish requirement. Impact: screen-enclosure frames are no longer required to be anodized or electrostatically painted aluminum matching the windows.
+5. **Elevations (Change in Facade) (3).** Previous: "All reconstruction including roofs shall be of the same or substantially similar material, colors, etc. as the original construction of the house." Current: "All reconstruction shall be of substantially similar material, colors, etc. as the original construction of the house." Impact: the sentence no longer names roofs, and it no longer offers "the same" as separate from "substantially similar." Roof changes remain in the Roofs section.
+6. **House Numbers.** 2020 item 3 was removed: "Any changes to original house numbers must be approved by ARC." The section no longer states that approval rule. Exterior changes still go through the Alteration Application Process.
+7. **Exterior Painting.** The Approved Paint Colors Exhibit sentence was replaced by the Sherwin-Williams page. See Significantly Modified, item 3.
+8. **Hurricane Protection.** The 2020 shutter limits listed under New Sections were not carried forward.
+9. **Solar Panels and Solar Collectors.** The 2020 flush-mount, street-visibility, warranty, and yard-mounted limits were not carried forward. See New Sections, item 5.
+10. **Flags.** The July entry that said the section was trimmed from 3 points to 1 was wrong. Three points remain.
+11. **Generators.** The earlier entry overstated fencing as new. See Significantly Modified, item 6.
+12. **Garage curtains.** The August entry treated the garage screen-door ban as new. It was 2020 Driveways item 6. See guideline edit 2 above.
+
+---
+
+## December 10, 2026
+
+*Document updated: December 10, 2026*
+
+Two Board-directed guideline edits after the Board's pre-adoption review. The inflatable cap remains at five (5) per holiday from November 17, 2026; the Board is still weighing resident feedback on the final number.
+
+1. **General Conditions / Construction Hours (7).** Previous: "Exterior construction, repair, and landscaping activity is prohibited from dusk to 7:00 a.m., Monday through Saturday, and is not permitted on Sundays or federal holidays except for emergency repairs." New: "Exterior construction, repair, and landscaping activity is prohibited from dusk to 7:00 a.m., Monday through Saturday. Exterior construction and repair work is permitted on Sundays between 9:00 a.m. and 5:00 p.m. Landscaping activity is not permitted on Sundays or federal holidays, and exterior construction and repair work is not permitted on federal holidays, except for emergency repairs." The owner/contractor and City of Minneola noise-ordinance sentences are unchanged. Impact: exterior construction and repair is now allowed Sundays 9:00 a.m.–5:00 p.m.; landscaping stays off-limits on Sundays, and the federal-holiday ban otherwise still stands.
+2. **Landscaping (5).** Previous: "A maximum of three (3) potted live plants, or four (4) live plants planted in the bed, and two (2) decorative ornaments are permitted in front of the house or in the rear of a home that is not screened…" followed by the ornament-height rule and the non-garage-side planter allowance. New: two added sentences — "A planter or planting bed large enough to hold more plants without crowding may contain additional live plants where the spacing and layout remain consistent with the intent of this section, subject to ARC approval." and "Existing plantings that exceed these maximums are not required to be removed; the limits apply when the plants are replaced or the bed or planter is otherwise changed." Impact: larger planters and beds can hold more plants with ARC approval, and a resident whose current bed exceeds the maximum is not forced to remove plants until they replace them or change the bed. The numeric maximums and the ornament rules are unchanged.
